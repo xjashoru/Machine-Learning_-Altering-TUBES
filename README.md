@@ -17,12 +17,3 @@ A machine learning app that estimates house prices in Washington State, USA, bas
 \- Random Forest Regressor
 
 \- XGBoost
-
-
-
-\## Run locally
-
-&#x20;   pip install -r requirements.txt
-
-&#x20;   streamlit run app.py
-
